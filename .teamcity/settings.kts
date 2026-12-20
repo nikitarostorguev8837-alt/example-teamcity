@@ -12,6 +12,7 @@ project {
 
 object Build : BuildType({
     name = "Build and test"
+    artifactRules = "target/*.jar"
 
     vcs {
         root(GitHub)
@@ -40,7 +41,6 @@ object Build : BuildType({
 
     triggers {
         vcs {
-            branchFilter = "+:*"
             enableQueueOptimization = false
         }
     }
